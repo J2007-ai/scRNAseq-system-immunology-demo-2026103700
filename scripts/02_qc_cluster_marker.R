@@ -118,6 +118,7 @@ marker_genes <- c(
   "LYZ", "LST1",               # Myeloid cells
   "S100A8", "S100A9",          # Neutrophils / inflammatory myeloid cells
   "FCGR3A", "MS4A7",           # Monocytes / macrophages
+  "CD68", "CD14",              # Monocytes / macrophages (revision 1)
   "MKI67", "TOP2A"             # Proliferating cells
 )
 

@@ -63,3 +63,5 @@ sequencing depth and biological question.
 For human data, mitochondrial genes usually start with MT-.
 
 For mouse data, mitochondrial genes usually start with mt-.
+
+Revision 1: added CD68 and CD14 to the immune marker panel.
